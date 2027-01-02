@@ -46,6 +46,28 @@ transform:translateY(-3px);
 a{color:#45e6b0}
 footer{text-align:center;padding:30px;border-top:1px solid #202b40;color:#aab6c9}
 @media(max-width:600px){header{align-items:flex-start;gap:12px;flex-direction:column}nav a{margin:0 12px 0 0}section{padding:45px 7%}}
+
+.typing-text {
+  font-size: 28px;
+  color: #45e6b0;
+  min-height: 45px;
+  border-right: 3px solid #45e6b0;
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3s steps(25) infinite alternate,
+             blink 0.7s infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
 </style>
 </head>
 <body>
@@ -68,7 +90,8 @@ footer{text-align:center;padding:30px;border-top:1px solid #202b40;color:#aab6c9
 <div class="hero-content">
   <div class="hero-text">
     <div class="tag">WELCOME TO MY PORTFOLIO</div>
-    <h1>Hi, I'm Ridwan 👋<br>Cybersecurity Enthusiast</h1>
+   <h1>Hi, I'm Ridwan 👋</h1>
+   <h2 class="typing-text">Cybersecurity Enthusiast</h2>
     <p class="tag">Actively Seeking Cybersecurity Internship Opportunities</p>
     <p>B.Tech CSE student at SR University, passionate about ethical hacking, cybersecurity, Python and AI-powered security solutions.</p>
     <a class="btn" href="#projects">Explore My Projects ↓</a>
